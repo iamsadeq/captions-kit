@@ -1,0 +1,4 @@
+# SenseVoice runs through sherpa-onnx (Apache-2.0). Tested with Python 3.10 to 3.14.
+sherpa-onnx==2.0.3
+numpy==2.2.6; python_version < "3.12"
+numpy==2.5.5; python_version >= "3.12"
